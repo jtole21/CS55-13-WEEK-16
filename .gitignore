@@ -1,0 +1,5 @@
+.DS_Store
+photo-gallery/node_modules
+photo-gallery/dist
+photo-gallery/test-results
+photo-gallery/playwright-report

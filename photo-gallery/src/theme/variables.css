@@ -1,0 +1,43 @@
+/* Paper, ink, and copper. Fraunces for titles, Outfit for the interface. */
+
+:root {
+  --ion-font-family: 'Outfit', 'Avenir Next', 'Segoe UI', sans-serif;
+  --ion-background-color: #f3ecdf;
+  --ion-background-color-rgb: 243, 236, 223;
+  --ion-text-color: #241c16;
+  --ion-text-color-rgb: 36, 28, 22;
+
+  --ion-color-primary: #c4622d;
+  --ion-color-primary-rgb: 196, 98, 45;
+  --ion-color-primary-contrast: #fffdf8;
+  --ion-color-primary-contrast-rgb: 255, 253, 248;
+  --ion-color-primary-shade: #ac5628;
+  --ion-color-primary-tint: #ca7242;
+
+  --ion-toolbar-background: #f3ecdf;
+  --ion-toolbar-color: #241c16;
+  --ion-tab-bar-background: #f7f1e7;
+  --ion-tab-bar-color: #8d7b6c;
+  --ion-tab-bar-color-selected: #c4622d;
+  --ion-card-background: transparent;
+}
+
+ion-toolbar {
+  --background: #f3ecdf;
+  --border-color: #eadfce;
+}
+
+ion-title {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 560;
+}
+
+ion-tab-bar {
+  --background: #f7f1e7;
+  border-top: 1px solid #eadfce;
+}
+
+ion-tab-button {
+  --color: #8d7b6c;
+  --color-selected: #c4622d;
+}
